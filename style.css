@@ -5,6 +5,7 @@
   box-sizing: border-box;
 }
 
+
 :root {
   --couleur-texte: #1c1e21;
   --couleur-fond: #ffffff;
@@ -17,6 +18,7 @@
   --espace-3: 1.5rem;
 }
 
+
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
@@ -24,6 +26,7 @@ body {
   color: var(--couleur-texte);
   background: var(--couleur-fond);
 }
+
 
 .entete,
 .contenu,
@@ -33,9 +36,11 @@ body {
   padding: var(--espace-2);
 }
 
+
 .entete h1 {
   margin-bottom: 0;
 }
+
 
 .recherche label {
   display: block;
@@ -43,10 +48,12 @@ body {
   margin-bottom: var(--espace-1);
 }
 
+
 .recherche-ligne {
   display: flex;
   gap: var(--espace-1);
 }
+
 
 .recherche input {
   flex: 1;
@@ -56,6 +63,7 @@ body {
   border: 2px solid var(--couleur-bordure);
   border-radius: 6px;
 }
+
 
 button {
   padding: var(--espace-1) var(--espace-2);
@@ -67,11 +75,13 @@ button {
   cursor: pointer;
 }
 
+
 button:focus-visible,
 input:focus-visible {
   outline: 3px solid var(--couleur-accent);
   outline-offset: 2px;
 }
+
 
 .erreur {
   min-height: 1.5em;
@@ -79,19 +89,23 @@ input:focus-visible {
   font-weight: 700;
 }
 
+
 .resume {
   font-weight: 700;
 }
+
 
 .liste {
   padding: 0;
   list-style: none;
 }
 
+
 .liste li {
   padding: var(--espace-1) 0;
   border-bottom: 1px solid var(--couleur-bordure);
 }
+
 
 .liste li button {
   width: 100%;
@@ -101,6 +115,7 @@ input:focus-visible {
   border-color: var(--couleur-surface);
 }
 
+
 .detail:not(:empty) {
   margin-top: var(--espace-3);
   padding: var(--espace-2);
@@ -108,6 +123,36 @@ input:focus-visible {
   border-left: 4px solid var(--couleur-accent);
 }
 
+
 .pied {
   font-size: 0.9rem;
+}
+
+
+#departement {
+  padding: var(--espace-1) var(--espace-2);
+  font: inherit;
+  color: #ffffff;
+  background: var(--couleur-accent);
+  border: 2px solid var(--couleur-accent);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+#departement:hover {
+  background-color: #8f1cb9;
+}
+
+
+/* L'état du chargement : un message bien visible */
+.etat {
+  /* De l'espace autour du texte */
+  padding: var(--espace-2);
+  /* En gras */
+  font-weight: 700;
+  /* Un fond gris clair */
+  background: var(--couleur-surface);
+  /* Un trait bleu à gauche */
+  border-left: 4px solid var(--couleur-accent);
 }
